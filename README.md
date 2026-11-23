@@ -55,12 +55,10 @@ La ejecución realiza diez casos válidos e inválidos y guarda los eventos en
 py -m unittest discover -s tests -v
 ```
 
-## Documentación
+## Aporte desarrollado
 
-- `docs/decisiones_formato.md`: decisiones provisionales y pregunta pendiente.
-- `docs/arquitectura.md`: alcance y organización de las clases.
-- `docs/casos_simulacion.md`: lista de las diez operaciones.
-- `docs/trabajo_colaborativo.md`: propuesta de reparto para el equipo.
-
-Las reglas para ramas, commits y pull requests están en `CONTRIBUTING.md`.
+La rama `feature/jahleel-excepciones-simulaciones` contiene el manejo de
+excepciones, el registro de eventos y diez simulaciones con datos válidos e
+inválidos. Las clases y métodos incluyen docstrings y comentarios en las
+decisiones que requieren explicación.
 
